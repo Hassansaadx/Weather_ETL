@@ -1,0 +1,18 @@
+test_TC01_five_cities_and_raw_json (test_weather_etl.ApiTests.test_TC01_five_cities_and_raw_json) ... ok
+test_TC02_authentication_and_access_errors_stop_immediately (test_weather_etl.ApiTests.test_TC02_authentication_and_access_errors_stop_immediately) ... ok
+test_TC03_invalid_coordinates_and_not_found_skip (test_weather_etl.ApiTests.test_TC03_invalid_coordinates_and_not_found_skip) ... ok
+test_TC04_rate_limit_accepts_http_date (test_weather_etl.ApiTests.test_TC04_rate_limit_accepts_http_date) ... ok
+test_TC04_rate_limit_uses_retry_after_cap_and_fallback (test_weather_etl.ApiTests.test_TC04_rate_limit_uses_retry_after_cap_and_fallback) ... ok
+test_TC05_server_errors_exhaust_four_attempts_then_continue (test_weather_etl.ApiTests.test_TC05_server_errors_exhaust_four_attempts_then_continue) ... ok
+test_TC06_timeout_and_connection_failure_retry (test_weather_etl.ApiTests.test_TC06_timeout_and_connection_failure_retry) ... ok
+test_TC07_invalid_json_and_other_request_exception_skip (test_weather_etl.ApiTests.test_TC07_invalid_json_and_other_request_exception_skip) ... ok
+test_TC07_validation_types_nulls_and_deduplication (test_weather_etl.DataTests.test_TC07_validation_types_nulls_and_deduplication) ... ok
+test_no_extracted_or_valid_rows_never_load (test_weather_etl.DataTests.test_no_extracted_or_valid_rows_never_load) ... ok
+test_TC08_replay_three_times_never_reinserts_or_updates (test_weather_etl.DatabaseTests.test_TC08_replay_three_times_never_reinserts_or_updates) ... ok
+test_TC09_database_connection_failure_is_sanitized (test_weather_etl.DatabaseTests.test_TC09_database_connection_failure_is_sanitized) ... ok
+test_TC10_insert_failure_rolls_back_and_closes (test_weather_etl.DatabaseTests.test_TC10_insert_failure_rolls_back_and_closes) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.154s
+
+OK

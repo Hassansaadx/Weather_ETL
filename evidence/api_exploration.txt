@@ -1,0 +1,46 @@
+HTTP 200
+{
+  "coord": {
+    "lon": 31.2357,
+    "lat": 30.0444
+  },
+  "weather": [
+    {
+      "id": 721,
+      "main": "Haze",
+      "description": "haze",
+      "icon": "50n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 16.33,
+    "feels_like": 15.35,
+    "temp_min": 15.7,
+    "temp_max": 16.33,
+    "pressure": 1021,
+    "humidity": 51,
+    "sea_level": 1021,
+    "grnd_level": 1019
+  },
+  "visibility": 5000,
+  "wind": {
+    "speed": 2.57,
+    "deg": 20
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1797273656,
+  "sys": {
+    "type": 1,
+    "id": 2514,
+    "country": "EG",
+    "sunrise": 1797223367,
+    "sunset": 1797260193
+  },
+  "timezone": 7200,
+  "id": 7922173,
+  "name": "Al ‘Atabah",
+  "cod": 200
+}

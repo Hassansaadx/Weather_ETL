@@ -1,0 +1,12 @@
+Live SQL Server Express | WeatherDB.dbo.WeatherData
+Run / database row count / SHA-256 of complete rows ordered by WeatherID
+Initial load 5 5e718cf1e10cf43928bbbef41478d7ae5e4df50291f91ce61ae8a95dd041fcef
+Saved JSON replay 1 5 5e718cf1e10cf43928bbbef41478d7ae5e4df50291f91ce61ae8a95dd041fcef
+Saved JSON replay 2 5 5e718cf1e10cf43928bbbef41478d7ae5e4df50291f91ce61ae8a95dd041fcef
+Saved JSON replay 3 5 5e718cf1e10cf43928bbbef41478d7ae5e4df50291f91ce61ae8a95dd041fcef
+All replay comparisons included WeatherID and the original LoadDateTime.
+Duplicate business keys after each run: 0.
+Later live API batch: 5 valid, 5 inserted, 0 skipped.
+Database rows after new observations: 10.
+SHA-256 of retained original rows: 5e718cf1e10cf43928bbbef41478d7ae5e4df50291f91ce61ae8a95dd041fcef
+Original rows and LoadDateTime unchanged; duplicate business keys: 0.

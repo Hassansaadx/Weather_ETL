@@ -1,0 +1,213 @@
+2026-12-14T18:45:54Z | INFO | ETL pipeline started
+2026-12-14T18:45:54Z | INFO | API exploration started
+2026-12-14T18:45:54Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:45:54Z | INFO | API exploration ended
+2026-12-14T18:45:54Z | INFO | Pipeline completed successfully
+2026-12-14T18:45:54Z | INFO | ETL pipeline started
+2026-12-14T18:45:54Z | INFO | Extraction started
+2026-12-14T18:45:54Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:45:54Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:45:54Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:45:54Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:45:55Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:45:55Z | INFO | Extracted records: 5
+2026-12-14T18:45:55Z | INFO | Extraction ended
+2026-12-14T18:45:55Z | INFO | Transformation started
+2026-12-14T18:45:55Z | INFO | Transformed records: 5
+2026-12-14T18:45:55Z | INFO | Transformation ended
+2026-12-14T18:45:55Z | INFO | Validation and CSV export started
+2026-12-14T18:45:55Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:45:55Z | INFO | Valid records: 5
+2026-12-14T18:45:55Z | INFO | Rejected records: 0
+2026-12-14T18:45:55Z | INFO | Validation and CSV export ended
+2026-12-14T18:45:55Z | INFO | Load started
+2026-12-14T18:45:55Z | INFO | Inserted records: 5
+2026-12-14T18:45:55Z | INFO | Skipped database duplicates: 0
+2026-12-14T18:45:55Z | INFO | Load ended
+2026-12-14T18:45:55Z | INFO | Pipeline completed successfully
+2026-12-14T18:46:25Z | INFO | ETL pipeline started (saved JSON replay)
+2026-12-14T18:46:25Z | INFO | Extraction started
+2026-12-14T18:46:25Z | INFO | Extracted records from saved JSON: 5
+2026-12-14T18:46:25Z | INFO | Extraction ended
+2026-12-14T18:46:25Z | INFO | Transformation started
+2026-12-14T18:46:25Z | INFO | Transformed records: 5
+2026-12-14T18:46:25Z | INFO | Transformation ended
+2026-12-14T18:46:25Z | INFO | Validation and CSV export started
+2026-12-14T18:46:25Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:46:25Z | INFO | Valid records: 5
+2026-12-14T18:46:25Z | INFO | Rejected records: 0
+2026-12-14T18:46:25Z | INFO | Validation and CSV export ended
+2026-12-14T18:46:25Z | INFO | Load started
+2026-12-14T18:46:25Z | INFO | Inserted records: 0
+2026-12-14T18:46:25Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:46:25Z | INFO | Load ended
+2026-12-14T18:46:25Z | INFO | Pipeline completed successfully
+2026-12-14T18:46:25Z | INFO | ETL pipeline started (saved JSON replay)
+2026-12-14T18:46:25Z | INFO | Extraction started
+2026-12-14T18:46:25Z | INFO | Extracted records from saved JSON: 5
+2026-12-14T18:46:25Z | INFO | Extraction ended
+2026-12-14T18:46:25Z | INFO | Transformation started
+2026-12-14T18:46:25Z | INFO | Transformed records: 5
+2026-12-14T18:46:25Z | INFO | Transformation ended
+2026-12-14T18:46:25Z | INFO | Validation and CSV export started
+2026-12-14T18:46:25Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:46:25Z | INFO | Valid records: 5
+2026-12-14T18:46:25Z | INFO | Rejected records: 0
+2026-12-14T18:46:25Z | INFO | Validation and CSV export ended
+2026-12-14T18:46:25Z | INFO | Load started
+2026-12-14T18:46:25Z | INFO | Inserted records: 0
+2026-12-14T18:46:25Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:46:25Z | INFO | Load ended
+2026-12-14T18:46:25Z | INFO | Pipeline completed successfully
+2026-12-14T18:46:25Z | INFO | ETL pipeline started (saved JSON replay)
+2026-12-14T18:46:25Z | INFO | Extraction started
+2026-12-14T18:46:25Z | INFO | Extracted records from saved JSON: 5
+2026-12-14T18:46:25Z | INFO | Extraction ended
+2026-12-14T18:46:25Z | INFO | Transformation started
+2026-12-14T18:46:25Z | INFO | Transformed records: 5
+2026-12-14T18:46:25Z | INFO | Transformation ended
+2026-12-14T18:46:25Z | INFO | Validation and CSV export started
+2026-12-14T18:46:25Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:46:25Z | INFO | Valid records: 5
+2026-12-14T18:46:25Z | INFO | Rejected records: 0
+2026-12-14T18:46:25Z | INFO | Validation and CSV export ended
+2026-12-14T18:46:25Z | INFO | Load started
+2026-12-14T18:46:25Z | INFO | Inserted records: 0
+2026-12-14T18:46:25Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:46:25Z | INFO | Load ended
+2026-12-14T18:46:25Z | INFO | Pipeline completed successfully
+2026-12-14T18:48:14Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:48:14Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:48:14Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:48:14Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:48:14Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:48:14Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:48:14Z | INFO | Extracted records: 5
+2026-12-14T18:48:14Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:48:14Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:48:14Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:48:14Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:48:14Z | INFO | Fresh observation verification load started
+2026-12-14T18:48:14Z | INFO | Inserted records: 0
+2026-12-14T18:48:14Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:48:14Z | INFO | Fresh observation verification load ended
+2026-12-14T18:49:19Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:49:19Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:49:19Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:49:19Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:49:19Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:49:20Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:49:20Z | INFO | Extracted records: 5
+2026-12-14T18:49:20Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:49:20Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:49:20Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:49:20Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:49:20Z | INFO | Fresh observation verification load started
+2026-12-14T18:49:20Z | INFO | Inserted records: 0
+2026-12-14T18:49:20Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:49:20Z | INFO | Fresh observation verification load ended
+2026-12-14T18:50:20Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:50:20Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:50:20Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:50:20Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:50:20Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:50:20Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:50:20Z | INFO | Extracted records: 5
+2026-12-14T18:50:20Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:50:20Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:50:20Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:50:20Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:50:20Z | INFO | Fresh observation verification load started
+2026-12-14T18:50:20Z | INFO | Inserted records: 0
+2026-12-14T18:50:20Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:50:20Z | INFO | Fresh observation verification load ended
+2026-12-14T18:51:20Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:51:21Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:51:21Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:51:21Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:51:21Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:51:21Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:51:21Z | INFO | Extracted records: 5
+2026-12-14T18:51:21Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:51:21Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:51:21Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:51:21Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:51:21Z | INFO | Fresh observation verification load started
+2026-12-14T18:51:21Z | INFO | Inserted records: 0
+2026-12-14T18:51:21Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:51:21Z | INFO | Fresh observation verification load ended
+2026-12-14T18:52:21Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:52:21Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:52:21Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:52:22Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:52:22Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:52:22Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:52:22Z | INFO | Extracted records: 5
+2026-12-14T18:52:22Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:52:22Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:52:22Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:52:22Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:52:22Z | INFO | Fresh observation verification load started
+2026-12-14T18:52:22Z | INFO | Inserted records: 0
+2026-12-14T18:52:22Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:52:22Z | INFO | Fresh observation verification load ended
+2026-12-14T18:53:22Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:53:22Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:53:22Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:53:22Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:53:22Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:53:22Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:53:22Z | INFO | Extracted records: 5
+2026-12-14T18:53:22Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:53:22Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:53:22Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:53:22Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:53:22Z | INFO | Fresh observation verification load started
+2026-12-14T18:53:22Z | INFO | Inserted records: 0
+2026-12-14T18:53:22Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:53:22Z | INFO | Fresh observation verification load ended
+2026-12-14T18:54:22Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:54:23Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:54:23Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:54:23Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:54:23Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:54:23Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:54:23Z | INFO | Extracted records: 5
+2026-12-14T18:54:23Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:54:23Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:54:23Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:54:23Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:54:23Z | INFO | Fresh observation verification load started
+2026-12-14T18:54:23Z | INFO | Inserted records: 0
+2026-12-14T18:54:23Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:54:23Z | INFO | Fresh observation verification load ended
+2026-12-14T18:55:23Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:55:24Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:55:24Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:55:24Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:55:25Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:55:25Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:55:25Z | INFO | Extracted records: 5
+2026-12-14T18:55:25Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:55:25Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:55:25Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:55:25Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:55:25Z | INFO | Fresh observation verification load started
+2026-12-14T18:55:25Z | INFO | Inserted records: 0
+2026-12-14T18:55:25Z | INFO | Skipped database duplicates: 5
+2026-12-14T18:55:25Z | INFO | Fresh observation verification load ended
+2026-12-14T18:56:25Z | INFO | Fresh observation verification extraction started
+2026-12-14T18:56:26Z | INFO | Alexandria HTTP 200 on attempt 1/4
+2026-12-14T18:56:26Z | INFO | Cairo HTTP 200 on attempt 1/4
+2026-12-14T18:56:26Z | INFO | Giza HTTP 200 on attempt 1/4
+2026-12-14T18:56:26Z | INFO | Tanta HTTP 200 on attempt 1/4
+2026-12-14T18:56:26Z | INFO | Mansoura HTTP 200 on attempt 1/4
+2026-12-14T18:56:26Z | INFO | Extracted records: 5
+2026-12-14T18:56:26Z | INFO | Fresh observation verification extraction ended
+2026-12-14T18:56:26Z | INFO | Fresh observation verification transformation and validation started
+2026-12-14T18:56:26Z | INFO | DataFrame duplicates removed: 0
+2026-12-14T18:56:26Z | INFO | Fresh observation verification transformation and validation ended
+2026-12-14T18:56:26Z | INFO | Fresh observation verification load started
+2026-12-14T18:56:26Z | INFO | Inserted records: 5
+2026-12-14T18:56:26Z | INFO | Skipped database duplicates: 0
+2026-12-14T18:56:26Z | INFO | Fresh observation verification load ended

@@ -1,0 +1,226 @@
+[
+  {
+    "coord": {
+      "lon": 29.9187,
+      "lat": 31.2001
+    },
+    "weather": [
+      {
+        "id": 802,
+        "main": "Clouds",
+        "description": "scattered clouds",
+        "icon": "03n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 13.9,
+      "feels_like": 13.1,
+      "temp_min": 13.9,
+      "temp_max": 13.9,
+      "pressure": 1020,
+      "humidity": 67,
+      "sea_level": 1020,
+      "grnd_level": 1020
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.57,
+      "deg": 250
+    },
+    "clouds": {
+      "all": 40
+    },
+    "dt": 1797273931,
+    "sys": {
+      "type": 1,
+      "id": 2511,
+      "country": "EG",
+      "sunrise": 1797223846,
+      "sunset": 1797260347
+    },
+    "timezone": 7200,
+    "id": 360015,
+    "name": "Ash Shāţibī",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 31.2357,
+      "lat": 30.0444
+    },
+    "weather": [
+      {
+        "id": 721,
+        "main": "Haze",
+        "description": "haze",
+        "icon": "50n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 16.33,
+      "feels_like": 15.35,
+      "temp_min": 15.7,
+      "temp_max": 16.33,
+      "pressure": 1021,
+      "humidity": 51,
+      "sea_level": 1021,
+      "grnd_level": 1019
+    },
+    "visibility": 5000,
+    "wind": {
+      "speed": 2.57,
+      "deg": 20
+    },
+    "clouds": {
+      "all": 75
+    },
+    "dt": 1797273656,
+    "sys": {
+      "type": 1,
+      "id": 2514,
+      "country": "EG",
+      "sunrise": 1797223367,
+      "sunset": 1797260193
+    },
+    "timezone": 7200,
+    "id": 7922173,
+    "name": "Al ‘Atabah",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 31.2089,
+      "lat": 30.0131
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 16.4,
+      "feels_like": 15.35,
+      "temp_min": 15.77,
+      "temp_max": 16.4,
+      "pressure": 1021,
+      "humidity": 48,
+      "sea_level": 1021,
+      "grnd_level": 1018
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.25,
+      "deg": 341,
+      "gust": 4.67
+    },
+    "clouds": {
+      "all": 99
+    },
+    "dt": 1797273932,
+    "sys": {
+      "type": 1,
+      "id": 2514,
+      "country": "EG",
+      "sunrise": 1797223369,
+      "sunset": 1797260204
+    },
+    "timezone": 7200,
+    "id": 360995,
+    "name": "Giza",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 31.0004,
+      "lat": 30.7865
+    },
+    "weather": [
+      {
+        "id": 800,
+        "main": "Clear",
+        "description": "clear sky",
+        "icon": "01n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 12.44,
+      "feels_like": 11.33,
+      "temp_min": 12.44,
+      "temp_max": 12.44,
+      "pressure": 1021,
+      "humidity": 61,
+      "sea_level": 1021,
+      "grnd_level": 1020
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 1.57,
+      "deg": 229,
+      "gust": 2.19
+    },
+    "clouds": {
+      "all": 5
+    },
+    "dt": 1797273932,
+    "sys": {
+      "country": "EG",
+      "sunrise": 1797223527,
+      "sunset": 1797260146
+    },
+    "timezone": 7200,
+    "id": 347497,
+    "name": "Tanta",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 31.3785,
+      "lat": 31.0409
+    },
+    "weather": [
+      {
+        "id": 801,
+        "main": "Clouds",
+        "description": "few clouds",
+        "icon": "02n"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 14.29,
+      "feels_like": 13.26,
+      "temp_min": 14.29,
+      "temp_max": 14.29,
+      "pressure": 1021,
+      "humidity": 57,
+      "sea_level": 1021,
+      "grnd_level": 1020
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2,
+      "deg": 295,
+      "gust": 3.43
+    },
+    "clouds": {
+      "all": 20
+    },
+    "dt": 1797273932,
+    "sys": {
+      "country": "EG",
+      "sunrise": 1797223472,
+      "sunset": 1797260020
+    },
+    "timezone": 7200,
+    "id": 360761,
+    "name": "Al Mansurah",
+    "cod": 200
+  }
+]

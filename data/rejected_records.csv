@@ -1,0 +1,1 @@
+CityID,CityName,CountryCode,Latitude,Longitude,Temperature,FeelsLike,MinTemperature,MaxTemperature,Humidity,Pressure,WindSpeed,Cloudiness,WeatherCondition,WeatherDescription,ObservationDateTime,LoadDateTime,TemperatureDifference,RejectionReason
